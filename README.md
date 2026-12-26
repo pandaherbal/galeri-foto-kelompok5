@@ -12,7 +12,7 @@ Aplikasi galeri foto mobile yang dibangun menggunakan Flutter dan Dart. Aplikasi
 
 ## Repository
 
-https://github.com/pandaherbal/galeri-foto-kelompok5
+[Galeri Foto Kelompok 5](https://github.com/pandaherbal/galeri-foto-kelompok5)
 
 ## Struktur Proyek
 
@@ -22,13 +22,19 @@ https://github.com/pandaherbal/galeri-foto-kelompok5
 - `lib/app_info.dart` : Informasi judul aplikasi.
 - `supabase/setup.sql` : Skrip SQL untuk membuat tabel, kebijakan RLS, Realtime, dan Storage Bucket.
 
+## Prasyarat
+
+- Flutter 3.47 atau lebih baru (Dart 3.13.4 atau lebih baru).
+- Git.
+- Akun Supabase.
+
 ## Cara Setup Supabase
 
-1. Buat akun dan proyek baru melalui https://supabase.com.
+1. Buat akun dan proyek baru melalui [Supabase](https://supabase.com).
 2. Buka menu SQL Editor.
 3. Pilih New Query.
 4. Salin seluruh isi file `supabase/setup.sql`.
-5. Klik Run untuk menjalankan skrip SQL.
+5. Klik Run untuk menjalankan skrip SQL. Cukup sekali, karena jika diulang akan muncul error "already exists".
 6. Pastikan tabel `photos` tersedia pada Table Editor.
 7. Pastikan bucket `photos` tersedia pada menu Storage.
 8. Buka Project Settings → API untuk mendapatkan Project URL dan anon public key.
