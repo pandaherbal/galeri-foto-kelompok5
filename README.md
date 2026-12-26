@@ -1,6 +1,6 @@
 # Galeri Foto — Studi Kasus 1 (PBO DTI3019)
 
-Aplikasi galeri foto mobile yang dibangun menggunakan Flutter dan Dart. Aplikasi ini mendukung penyimpanan foto melalui Supabase dan penyimpanan lokal menggunakan SQLite.
+Aplikasi galeri foto mobile yang dibangun menggunakan Flutter dan Dart. Aplikasi ini dirancang untuk menyimpan foto secara online melalui Supabase. Penyimpanan lokal dengan SQLite direncanakan pada Minggu 3 (P15).
 
 ## Anggota Kelompok (Kelas 3A — Kelompok 5)
 
